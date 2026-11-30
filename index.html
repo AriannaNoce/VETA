@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veta · Ficha de ejemplo</title>
+<style>
+:root{--t:#8A3A2E;--c:#F0EADF;--m:#2A2620;--b:#D3BFAE;--g:#2F5B2A}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--c);color:var(--m);line-height:1.45}
+.wrap{max-width:480px;margin:0 auto;background:#FBF7F0;min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.08)}
+header{background:var(--t);color:var(--c);padding:18px 20px;display:flex;justify-content:space-between;align-items:center}
+header b{font:700 26px Georgia,serif}header span{font-size:13px;opacity:.85}
+.demo{background:#FFF3C4;color:#6a5200;font-size:13px;padding:8px 20px;text-align:center}
+section{padding:16px 20px 0}
+h1{font-size:26px;margin-top:6px}.mut{color:#6d645a;font-size:15px}
+.ok{background:#E4EFE2;border:2px solid #6E9A68;color:var(--g);border-radius:12px;padding:12px 14px;font-weight:700;margin:14px 20px 0}
+.lab{font-size:12px;letter-spacing:2px;font-weight:700;color:var(--t);margin-bottom:8px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #e9dfd1;font-size:15px}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ph div{height:96px;border-radius:12px;border:2px solid #b78250;background:repeating-linear-gradient(8deg,#d49a5f 0 7px,#c58a50 7px 14px,#dba66f 14px 20px);position:relative}
+.ph i{position:absolute;left:6px;bottom:5px;font:600 11px system-ui;color:#fff;background:rgba(58,34,16,.65);padding:2px 6px;border-radius:6px;font-style:normal}
+.box{background:#fff;border:2px solid var(--b);border-radius:14px;padding:14px 16px;font-size:15px}
+.tl div{display:flex;gap:12px;padding:6px 0}.tl em{flex:none;width:12px;height:12px;border-radius:50%;background:var(--t);margin-top:7px}.tl span{color:#6d645a;font-size:13px;display:block}
+.addr{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-size:17px;margin:4px 0}
+.btns{display:flex;gap:10px;padding:16px 20px 0}
+button{flex:1;border-radius:14px;padding:15px 8px;font:700 15px system-ui;cursor:pointer}
+.b1{background:var(--t);color:#fff;border:0}.b2{background:#fff;color:var(--t);border:2px solid var(--t)}
+#res{margin:12px 20px 0;padding:12px 14px;border-radius:12px;background:#fff;border:2px dashed var(--b);font-size:14px;display:none}
+footer{padding:22px 20px 30px;text-align:center;font:italic 16px Georgia,serif;color:var(--t)}
+footer small{display:block;font:12px system-ui;color:#8e8e8e;margin-top:8px;font-style:normal}
+</style></head><body><div class="wrap">
+<header><b>Veta</b><span>Ficha de la guitarra</span></header>
+<div class="demo">Ficha de ejemplo · taller, datos y firma ficticios</div>
+<div class="ok">✓ Certificado auténtico · Serie 027</div>
+<section><h1>Taller Martín (ejemplo)</h1><div class="mut">Luthier: Martín [apellido] · Córdoba, Argentina</div></section>
+<section><div class="row"><span>Modelo</span><b>Clásica 2026</b></div><div class="row"><span>Número de serie</span><b>027</b></div></section>
+<section><div class="lab">FOTOGRAFÍAS</div><div class="ph"><div><i>Tapa</i></div><div><i>Aros y fondo</i></div><div><i>Clavijero</i></div></div></section>
+<section><div class="lab">CARACTERÍSTICAS DECLARADAS</div><div class="box">
+<div class="row"><span>Tapa</span><b>[especie]</b></div><div class="row"><span>Aros y fondo</span><b>[especie]</b></div><div class="row"><span>Mango y diapasón</span><b>[especie]</b></div><div class="row" style="border:0"><span>Terminación</span><b>[laca / goma laca]</b></div></div></section>
+<section><div class="lab">HISTORIAL</div><div class="box tl">
+<div><em></em><p><b>Certificado emitido por el taller</b><span>[fecha]</span></p></div>
+<div><em></em><p><b>Primera propietaria</b><span>[fecha]</span></p></div>
+<div><em></em><p><b>Reparación firmada por el taller</b> · ajuste de puente<span>[fecha]</span></p></div></div></section>
+<section><div class="lab">FIRMA DEL CERTIFICADO</div><div class="box"><b>Billetera que emitió el certificado</b><div class="addr">0x7a3F…c91B</div><span style="color:var(--g);font-weight:700">✓ Esta dirección pertenece al luthier</span><br><span class="mut">Coincide con la que publica el taller.</span></div></section>
+<div class="btns"><button class="b1" onclick="r('Es una demostración. En el servicio real, aquí se descargaría el expediente completo en PDF firmado.')">Descargar expediente</button><button class="b2" onclick="r('Es una demostración. En el servicio real, la firma se verifica en la red pública y se confirma que la ficha no fue modificada.')">Verificar firma</button></div>
+<div id="res"></div>
+<footer>Tu guitarra con su historia, verificable por quien quiera.<small>Maqueta ilustrativa del proyecto Veta · Emprendimientos Digitales II</small></footer>
+</div>
+<script>function r(t){var e=document.getElementById('res');e.textContent=t;e.style.display='block'}</script>
+</body></html>
